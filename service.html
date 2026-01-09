@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services &amp; Pricing | Whole Body Wellness NM</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec136d",
+                        "background-light": "#f8f6f7",
+                        "background-dark": "#221018",
+                        "wellness-green": "#4a5d4e", // Muted sage for accents
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#181114] dark:text-white transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#f4f0f2] dark:border-[#3a2a31] px-10 py-3 bg-white dark:bg-background-dark sticky top-0 z-50">
+<div class="flex items-center gap-4 text-[#181114] dark:text-white">
+<div class="size-6 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">spa</span>
+</div>
+<h2 class="text-[#181114] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Whole Body Wellness NM</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-[#181114] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-primary text-sm font-bold leading-normal border-b-2 border-primary" href="#">Services</a>
+<a class="text-[#181114] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">About</a>
+<a class="text-[#181114] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-all">
+<span class="truncate">Book Appointment</span>
+</button>
+</div>
+</header>
+<main class="flex flex-col items-center">
+<!-- Hero Section -->
+<div class="w-full max-w-[1280px] @container">
+<div class="@[480px]:p-6">
+<div class="flex min-h-[400px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4 text-center" data-alt="Serene treatment room with soft lighting and minimalist decor" style='background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAdPqpBYxFyls6zzM28flxOXyAOfXP1ze1v1ja3GvyzxEHsJjlgKG7taP-di66Oo8KdQmGKhyd5id37S7reuq4IoZIWrx8mkn1dl5o8xbuyuIFMuf_OYvDXyrpo2CPsgUqRxAO8XKBw7K4p8EKuUJDZ8VHRNDlvpzrgnkr7WflYkMCJINL3qcH1u_1IzNyqNx-x9oytMtbfeFKmoEj5dhfUO8om5Y-5AsCGfAbA8XzLPzOwI5dwcVpWjim4z9ADVtzfWPD1s4xwTXJP");'>
+<div class="flex flex-col gap-4 max-w-[800px]">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl">
+                                    Our Services &amp; Pricing
+                                </h1>
+<p class="text-white text-base font-normal leading-normal @[480px]:text-lg opacity-90">
+                                    Experience holistic health and professional care in a serene environment designed for your total well-being. From therapeutic massage to advanced esthetics, we tailor every session to your needs.
+                                </p>
+</div>
+<button class="flex min-w-[180px] cursor-pointer items-center justify-center overflow-hidden rounded h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:scale-105 transition-transform">
+<span class="truncate">View All Treatments</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Category Navigation (Sticky) -->
+<div class="w-full bg-white dark:bg-background-dark border-b border-[#f4f0f2] dark:border-[#3a2a31] sticky top-[65px] z-40">
+<div class="max-w-[960px] mx-auto px-4">
+<div class="flex justify-start sm:justify-center overflow-x-auto no-scrollbar gap-8 py-2">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-primary text-[#181114] dark:text-white pb-2 pt-3 shrink-0" href="#massage">
+<p class="text-sm font-bold leading-normal">Massage Therapy</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-[#896172] dark:text-gray-400 pb-2 pt-3 shrink-0 hover:text-primary transition-colors" href="#specialized">
+<p class="text-sm font-bold leading-normal">Specialized Treatments</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-[#896172] dark:text-gray-400 pb-2 pt-3 shrink-0 hover:text-primary transition-colors" href="#esthetics">
+<p class="text-sm font-bold leading-normal">Esthetics</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-[#896172] dark:text-gray-400 pb-2 pt-3 shrink-0 hover:text-primary transition-colors" href="#memberships">
+<p class="text-sm font-bold leading-normal">Memberships</p>
+</a>
+</div>
+</div>
+</div>
+<!-- Services Content -->
+<div class="layout-content-container flex flex-col max-w-[960px] w-full px-4 py-10 gap-16">
+<!-- Section: Massage Therapy -->
+<section class="scroll-mt-32" id="massage">
+<div class="flex items-center gap-2 mb-6 border-l-4 border-wellness-green pl-4">
+<h2 class="text-[#181114] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Massage Therapy</h2>
+</div>
+<p class="text-[#896172] dark:text-gray-300 mb-8 max-w-2xl">Restore balance to your body with our range of therapeutic massage services. Our licensed therapists use a variety of techniques to address tension and promote relaxation.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service Card 1 -->
+<div class="flex flex-col bg-white dark:bg-[#2d1a23] rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Hands performing a relaxing back massage with oils" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCYheE-OSaxPQFqWXd9zakEiWKpQRyHVgMpKsBK83EAc5M8utjKmvos1ahjYSl--mk8IXEeivna-R2kesj7ax1sh2SV1DWD1Wx6VzHfgpCaxH8u-h2vXyZQNddZ_HV6ZD91W3WbrE8IGa-Av6b1EIOUX8Q-3RMvJH5ltjEOtHUouSR23oFH4in6IEPv-IOW0VCLcyLh5tK69JLYJCbD794DBwSlmsFFr23N9IGgpAhw3v_1Z_GwtTi6t_0lcAX66henNBYfzTyFqZfj");'></div>
+<div class="p-5 flex flex-col flex-1">
+<h3 class="text-[#181114] dark:text-white text-lg font-bold">Swedish Massage</h3>
+<div class="flex justify-between items-center my-2">
+<span class="text-wellness-green dark:text-green-400 text-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span> 60/90 Minutes
+                                        </span>
+<span class="text-primary font-bold">From $85</span>
+</div>
+<p class="text-[#896172] dark:text-gray-400 text-sm mb-6 flex-1">A classic relaxation treatment using long, rhythmic strokes to reduce stress and improve circulation throughout the body.</p>
+<button class="w-full py-2 bg-primary text-white font-bold rounded hover:bg-opacity-90 transition-all">Book Now</button>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="flex flex-col bg-white dark:bg-[#2d1a23] rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Therapist applying deep pressure to a client's shoulder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAxUPZGxpj_a25y1E416dqFIXtbtrmteDPhOzB0fta95IBdlWYttuIab6AvgI5tOrsY1TaOumM8XGT0mvZVnJqW4e4vTSVDH_vtlTcpSQDsd9lmODBKLWyFbIQ90M1HRHM_zZdBWQA37xkUjpiQkD2PEnejc-9V_NGRiYE9ig9AQd3UYXZrHSW6boqyc6RExMaQsYSkcdLPVqbM1UunehHb8Ca_pOSpBtP6rfeI2d5ucSJOn3xpeGAsQ0M7UQ5iSRzrGjRdSbfgR85d");'></div>
+<div class="p-5 flex flex-col flex-1">
+<h3 class="text-[#181114] dark:text-white text-lg font-bold">Deep Tissue</h3>
+<div class="flex justify-between items-center my-2">
+<span class="text-wellness-green dark:text-green-400 text-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span> 60/90 Minutes
+                                        </span>
+<span class="text-primary font-bold">From $105</span>
+</div>
+<p class="text-[#896172] dark:text-gray-400 text-sm mb-6 flex-1">Targets deeper layers of muscle and connective tissue to release chronic tension and address specific problem areas.</p>
+<button class="w-full py-2 bg-primary text-white font-bold rounded hover:bg-opacity-90 transition-all">Book Now</button>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="flex flex-col bg-white dark:bg-[#2d1a23] rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Pregnant woman receiving a comfortable side-lying massage" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAeIs3bFjOz9wWRbAXDgRH2X97m7UeIy32wOsIugiRzMPBcOF-AoYqwzv2YPUdUduT4zeBAA5uxgoY8Hb3Mcow4KvuKm0BFX0e8HQrYnllqw1BXl4XD6lOn-_HSTQDNJgeudYyEyeM5CJM0SxM2ccQpuYIhDUAnA7ws9tWbxQpc9F1JStMFcMqs_aO8rkCFgluRP7Q9fE6lExD0qD-a4aaNWvD0svLYTkFiU-6d74iXGCiC6-LiF5xq6SlcKXq9j3Ni2JLx8d_yEFM-");'></div>
+<div class="p-5 flex flex-col flex-1">
+<h3 class="text-[#181114] dark:text-white text-lg font-bold">Prenatal Massage</h3>
+<div class="flex justify-between items-center my-2">
+<span class="text-wellness-green dark:text-green-400 text-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span> 60 Minutes
+                                        </span>
+<span class="text-primary font-bold">$95</span>
+</div>
+<p class="text-[#896172] dark:text-gray-400 text-sm mb-6 flex-1">Specialized care for expectant mothers to reduce swelling, alleviate discomfort, and improve sleep quality.</p>
+<button class="w-full py-2 bg-primary text-white font-bold rounded hover:bg-opacity-90 transition-all">Book Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Specialized Treatments -->
+<section class="scroll-mt-32" id="specialized">
+<div class="flex items-center gap-2 mb-6 border-l-4 border-wellness-green pl-4">
+<h2 class="text-[#181114] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Specialized Treatments</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-wellness-green/10 dark:bg-wellness-green/5 rounded-xl p-8">
+<div class="space-y-6">
+<div class="flex flex-col gap-4 border-b border-wellness-green/20 pb-4">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-[#181114] dark:text-white text-xl font-bold">Reflexology</h4>
+<p class="text-[#896172] dark:text-gray-400 text-sm mt-1">Focuses on pressure points in the feet to promote healing elsewhere in the body.</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-bold">$75</p>
+<p class="text-xs text-[#896172] dark:text-gray-400">45 Min</p>
+</div>
+</div>
+<button class="self-start px-4 py-1.5 border border-primary text-primary hover:bg-primary hover:text-white rounded text-sm font-bold transition-all">Book Now</button>
+</div>
+<div class="flex flex-col gap-4 border-b border-wellness-green/20 pb-4">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-[#181114] dark:text-white text-xl font-bold">Myofascial Release</h4>
+<p class="text-[#896172] dark:text-gray-400 text-sm mt-1">A safe and effective hands-on technique that involves applying gentle sustained pressure.</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-bold">$115</p>
+<p class="text-xs text-[#896172] dark:text-gray-400">60 Min</p>
+</div>
+</div>
+<button class="self-start px-4 py-1.5 border border-primary text-primary hover:bg-primary hover:text-white rounded text-sm font-bold transition-all">Book Now</button>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-[#181114] dark:text-white text-xl font-bold">Craniosacral Therapy</h4>
+<p class="text-[#896172] dark:text-gray-400 text-sm mt-1">Gentle touch to release tension in the central nervous system.</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-bold">$125</p>
+<p class="text-xs text-[#896172] dark:text-gray-400">75 Min</p>
+</div>
+</div>
+<button class="self-start px-4 py-1.5 border border-primary text-primary hover:bg-primary hover:text-white rounded text-sm font-bold transition-all">Book Now</button>
+</div>
+</div>
+<div class="hidden md:block">
+<div class="rounded-xl overflow-hidden shadow-lg h-[400px] w-full bg-cover bg-center" data-alt="Close up of a practitioner's hands performing reflexology on a foot" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBqxBBsF4OEY7KT2HBmwUoNIE9YyLcMHKENzoTzkdZf5MErZx8_JwSzwuZOWcI5SgbgNASsGstPzI7b_F5QcrAn9YJ31jG3LHvmWEoFtlkGeXlyVo6F3lz-DmufKn-MCdQFwldqD-fbvMZ4tMWCkhFVTnIv7XLF8C42mKRb3wsVZ_rxhsz9BTTZitCGcTUhMIIRpTZy2-NrzA6Rloy3rPAsULtMWw3n-Ze39kd5NaEdq7LXPHT9Ot2OoutAG7fzJhtpyB1tb11-TZcx");'></div>
+</div>
+</div>
+</section>
+<!-- Section: Memberships -->
+<section class="scroll-mt-32" id="memberships">
+<div class="flex items-center gap-2 mb-8 border-l-4 border-wellness-green pl-4">
+<h2 class="text-[#181114] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Wellness Memberships</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-[#181114] text-white p-8 rounded-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-9xl">workspace_premium</span>
+</div>
+<h3 class="text-2xl font-bold mb-2">The Ritual</h3>
+<p class="text-primary text-xl font-bold mb-4">$79 / Month</p>
+<ul class="space-y-3 mb-8 text-gray-300">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> One 60-Min Swedish Massage</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> 10% Off Additional Services</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> 1 Guest Pass Per Year</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Exclusive Wellness Workshops</li>
+</ul>
+<button class="w-full py-3 bg-primary text-white font-bold rounded-lg hover:bg-opacity-90 transition-all">Join Ritual</button>
+</div>
+<div class="bg-white dark:bg-[#2d1a23] border-2 border-primary p-8 rounded-xl relative">
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full tracking-wider uppercase">Most Popular</div>
+<h3 class="text-2xl font-bold mb-2">The Sanctuary</h3>
+<p class="text-primary text-xl font-bold mb-4">$149 / Month</p>
+<ul class="space-y-3 mb-8 dark:text-gray-300">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-wellness-green text-sm">check_circle</span> Two 60-Min Sessions (Any Modality)</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-wellness-green text-sm">check_circle</span> 20% Off Additional Services</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-wellness-green text-sm">check_circle</span> 1 Complimentary Add-on Monthly</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-wellness-green text-sm">check_circle</span> Priority Booking Status</li>
+</ul>
+<button class="w-full py-3 bg-primary text-white font-bold rounded-lg hover:bg-opacity-90 transition-all">Join Sanctuary</button>
+</div>
+</div>
+</section>
+<!-- FAQs Section -->
+<section class="py-10">
+<h2 class="text-2xl font-bold mb-8 text-center">Frequently Asked Questions</h2>
+<div class="max-w-2xl mx-auto space-y-4">
+<div class="bg-white dark:bg-[#2d1a23] p-5 rounded-lg border border-gray-100 dark:border-[#3a2a31]">
+<h4 class="font-bold flex justify-between items-center cursor-pointer">
+                                    What is your cancellation policy?
+                                    <span class="material-symbols-outlined">expand_more</span>
+</h4>
+<p class="mt-3 text-[#896172] dark:text-gray-400 text-sm">We require at least 24 hours notice for any cancellations or changes to your appointment. Late cancellations may be subject to a fee.</p>
+</div>
+<div class="bg-white dark:bg-[#2d1a23] p-5 rounded-lg border border-gray-100 dark:border-[#3a2a31]">
+<h4 class="font-bold flex justify-between items-center cursor-pointer">
+                                    When should I arrive for my treatment?
+                                    <span class="material-symbols-outlined">expand_more</span>
+</h4>
+<p class="mt-3 text-[#896172] dark:text-gray-400 text-sm">We recommend arriving 15 minutes prior to your scheduled time to fill out any necessary paperwork and begin your relaxation process.</p>
+</div>
+<div class="bg-white dark:bg-[#2d1a23] p-5 rounded-lg border border-gray-100 dark:border-[#3a2a31]">
+<h4 class="font-bold flex justify-between items-center cursor-pointer">
+                                    Do you offer gift certificates?
+                                    <span class="material-symbols-outlined">expand_more</span>
+</h4>
+<p class="mt-3 text-[#896172] dark:text-gray-400 text-sm">Yes, we offer gift certificates for specific treatments or dollar amounts. They can be purchased online or in person.</p>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Final CTA Footer -->
+<section class="w-full bg-wellness-green text-white py-16 px-10">
+<div class="max-w-[960px] mx-auto text-center flex flex-col items-center gap-6">
+<h2 class="text-3xl font-black">Ready to start your journey?</h2>
+<p class="text-lg opacity-90 max-w-xl">Take the first step towards a healthier, more balanced you. Our practitioners are ready to support your wellness goals.</p>
+<div class="flex flex-wrap justify-center gap-4 mt-4">
+<button class="px-8 py-3 bg-primary text-white font-bold rounded-lg hover:scale-105 transition-transform">Book Your Session</button>
+<button class="px-8 py-3 bg-white text-wellness-green font-bold rounded-lg hover:bg-gray-100 transition-colors">Call (505) 555-0123</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-white dark:bg-background-dark py-12 px-10 border-t border-[#f4f0f2] dark:border-[#3a2a31]">
+<div class="max-w-[960px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-4 text-primary">
+<span class="material-symbols-outlined">spa</span>
+<span class="font-bold text-[#181114] dark:text-white">Whole Body Wellness</span>
+</div>
+<p class="text-xs text-[#896172] dark:text-gray-400 leading-relaxed">Dedicated to providing professional, holistic care for the Albuquerque community since 2015.</p>
+</div>
+<div>
+<h5 class="font-bold mb-4 text-sm uppercase tracking-wider">Services</h5>
+<ul class="text-sm text-[#896172] dark:text-gray-400 space-y-2">
+<li><a class="hover:text-primary" href="#">Massage</a></li>
+<li><a class="hover:text-primary" href="#">Skin Care</a></li>
+<li><a class="hover:text-primary" href="#">Body Treatments</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold mb-4 text-sm uppercase tracking-wider">Company</h5>
+<ul class="text-sm text-[#896172] dark:text-gray-400 space-y-2">
+<li><a class="hover:text-primary" href="#">About Us</a></li>
+<li><a class="hover:text-primary" href="#">Careers</a></li>
+<li><a class="hover:text-primary" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold mb-4 text-sm uppercase tracking-wider">Connect</h5>
+<div class="flex gap-4">
+<a class="text-[#896172] dark:text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="text-[#896172] dark:text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined">nest_eco_leaf</span></a>
+</div>
+</div>
+</div>
+<div class="max-w-[960px] mx-auto mt-12 pt-8 border-t border-[#f4f0f2] dark:border-[#3a2a31] text-center">
+<p class="text-[10px] text-[#896172] dark:text-gray-500">© 2024 Whole Body Wellness NM. All rights reserved. Privacy Policy | Terms of Service</p>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
